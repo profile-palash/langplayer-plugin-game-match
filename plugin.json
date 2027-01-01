@@ -1,45 +1,65 @@
 {
-    "apiVersion": 1,
-    "author": "Palash",
-    "entry": {
-        "file": "main.py",
-        "type": "python"
-    },
-    "game": {
-        "description": "Match each saved word with its meaning.",
-        "kind": "match",
-        "tab": "Match Game"
-    },
-    "help": "Match each saved word with its meaning. A quick game with four words at a time, made from your saved words.",
-    "homepage": "https://github.com/profile-palash/langplayer-plugin-game-match",
-    "hosts": [],
+  "aliases": [],
+  "apiVersion": 1,
+  "authCapability": {
+    "type": "none",
+    "userKey": false
+  },
+  "author": "Palash",
+  "capabilities": [
+    "word-game",
+    "practice-game",
+    "offline"
+  ],
+  "category": "Games",
+  "entry": {
+    "file": "main.py",
+    "type": "python"
+  },
+  "game": {
+    "description": "Match each saved word with its meaning.",
     "id": "org.langplayer.game.match",
-    "name": "Match Game",
-    "permissions": [],
-    "settings": [
+    "kind": "match",
+    "tab": "Match Game"
+  },
+  "help": "Match each saved word with its meaning. A quick game with four words at a time, made from your saved words.",
+  "homepage": "https://github.com/profile-palash/langplayer-plugin-game-match",
+  "hosts": [],
+  "id": "org.langplayer.game.match",
+  "languages": [
+    "*"
+  ],
+  "manifestVersion": 2,
+  "name": "Match Game",
+  "permissions": [],
+  "replaces": [],
+  "settings": [
+    {
+      "default": "mixed",
+      "help": "Which meaning to match: dictionary, AI, or a mix.",
+      "key": "meaningSource",
+      "label": "Meanings from",
+      "options": [
         {
-            "default": "mixed",
-            "help": "Which meaning to match: dictionary, AI, or a mix.",
-            "key": "meaningSource",
-            "label": "Meanings from",
-            "options": [
-                {
-                    "label": "Mixed",
-                    "value": "mixed"
-                },
-                {
-                    "label": "AI meaning",
-                    "value": "ai"
-                },
-                {
-                    "label": "Dictionary meaning",
-                    "value": "dictionary"
-                }
-            ],
-            "type": "choice"
+          "label": "Mixed",
+          "value": "mixed"
+        },
+        {
+          "label": "AI meaning",
+          "value": "ai"
+        },
+        {
+          "label": "Dictionary meaning",
+          "value": "dictionary"
         }
-    ],
-    "type": "word-game",
-    "updateUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-game-match/main/latest.json",
-    "version": "1.0.0"
+      ],
+      "role": "game.meaning-source",
+      "type": "choice"
+    }
+  ],
+  "settingsSchemaVersion": 2,
+  "setup": true,
+  "type": "word-game",
+  "updateUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-game-match/main/latest.json",
+  "version": "1.0.1"
 }
